@@ -12,7 +12,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='rosbox',
-    maintainer_email='rosbox@localhost',
+    maintainer_email='rosbox@example.com',
     description='AMR (Autonomous Mobile Robot) joystick teleoperation controller for Isaac Sim',
     license='BSD-3-Clause',
     extras_require={
