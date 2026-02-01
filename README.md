@@ -4,25 +4,36 @@ ROS2 workspace for Autonomous Mobile Robot (AMR) development using Isaac Sim and
 
 ## 🚀 Quick Start
 
-### One-Command Launch (Recommended)
-```bash
-# Launch complete AMR system (Isaac Sim + Joystick + Controller)
-./launch_amr_system.sh
-```
+### Manual Setup (Recommended)
 
-### Manual Setup
 ```bash
-# Build the workspace
+# 1. Build workspace
 colcon build --packages-select amr_controller
 
-# Source the workspace
+# 2. Source workspace
 source install/setup.bash
 
-# Run joystick node (separate terminal)
+# 3. Start Isaac Sim (separate terminal)
+# Navigate to your Isaac Sim installation and run:
+./isaac-sim.sh --empty --ros-ros2-bridge
+
+# 4. Run joystick node (separate terminal)
+source install/setup.bash
 ros2 joy
 
-# Run AMR controller
+# 5. Run AMR controller (separate terminal)
+source install/setup.bash
 ros2 run amr_controller amr_control_510
+```
+
+### Using Automation Scripts (Optional)
+
+```bash
+# Apply all bug fixes and enhancements
+./fix_amr_controller.sh
+
+# Launch with automation (experimental)
+./launch_amr_system.sh
 ```
 
 ## 📋 Overview
